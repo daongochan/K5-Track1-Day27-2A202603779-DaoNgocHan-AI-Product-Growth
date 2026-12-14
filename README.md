@@ -112,8 +112,6 @@ Giờ tính từ lúc bắt đầu buổi. Giảng viên có thể xê dịch t�
 
 ## 2. Trả lời sếp (3 dòng)
 
-<!-- Viết ở Trạm 5, sau khi đã tô màu dashboard. Mỗi dòng một câu, có số. -->
-
-- Đèn bật trước: <!-- Điền: id và tên chỉ số, đang bao nhiêu, màu gì (XANH / VÀNG / ĐỎ / XÁM) -->
-- Luật chạy đầu tiên: <!-- Điền: "Luật N", vì số nào trong Khối 2 vượt ngưỡng nào -->
-- Tôi sẽ KHÔNG: <!-- Điền: việc bạn sẽ không làm dù đèn đỏ (vế KHÔNG THÌ của luật đó) -->
+- Đèn bật trước: L1 (Tỷ lệ kích hoạt tuần đầu) hiện đạt 34,0% (4.080/12.000 người đăng ký mới ghi xong biên bản ngay ngày đầu), đang ở mức VÀNG (dưới ngưỡng xanh 35% và cảnh báo chất lượng phễu sau chiến dịch quảng cáo lớn Đợt 3 đang suy giảm nhanh ở các tuần kế tiếp).
+- Luật chạy đầu tiên: Luật 4 ⏹ kích hoạt ngay sáng thứ Hai vì chi phí AI tổng hợp O2 đã vọt lên 64.885đ/thuê bao/tháng (vượt xa ngưỡng đỏ 46.500đ/tháng do 9.000 người dùng miễn phí ngốn 22,5 triệu đồng AI, kéo thời gian hoàn vốn G2 lên 12,3 tháng), đồng thời chạy kế tiếp Luật 2 do L2 Đợt 3 rơi xuống 16,7% (< 20%).
+- Tôi sẽ KHÔNG: Tuyệt đối không tăng giá gói đột ngột áp lên 610 thuê bao trả tiền hiện hữu đang dùng ổn định, không tặng thêm lượt họp miễn phí và không đổ thêm tiền quảng cáo mở rộng phễu khi Đợt 3 đang rò rỉ cả chi phí AI lẫn giữ chân.
